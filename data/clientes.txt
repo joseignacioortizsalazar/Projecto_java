@@ -1,0 +1,6 @@
+# id;nombre;documento;correo;telefono
+1;Juan Martínez;1001234567;juan.martinez@gmail.com;3001234567
+2;María Rodríguez;1007654321;maria.rod@hotmail.com;3109876543
+3;Pedro Sánchez;80123456;pedro.sanchez@yahoo.com;3205551234
+4;Sofía Herrera;1012345678;sofia.herrera@gmail.com;3157778899
+5;Diego Castro;79876543;diego.castro@outlook.com;3014445566
